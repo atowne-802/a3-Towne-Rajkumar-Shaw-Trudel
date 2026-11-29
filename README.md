@@ -4,7 +4,6 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 * submission name: a3-AnnaTowne-RaghavanRajkumar-MadisonShaw-CarleyTrudel
 * Github Pages: https://atowne-802.github.io/a3-Towne-Rajkumar-Shaw-Trudel/
 
----
 ## Visualizations
 
 
