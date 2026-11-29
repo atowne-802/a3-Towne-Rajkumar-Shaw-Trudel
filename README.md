@@ -39,7 +39,7 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 
 ## Conclusions
 
-*** COMPARE OUR AVERAGE ERROR SCORES TO compare your average Error scores to the following chart ***
+*** COMPARE OUR AVERAGE ERROR SCORES TO THIS CHART (DELETE CHART AFTER COMPLETION ***
 ![cleveland results](img/cleveland-results.png)
 
 ## Design Achievements
