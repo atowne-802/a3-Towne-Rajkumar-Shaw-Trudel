@@ -1,5 +1,39 @@
-Assignment 3 - Replicating a Classic Experiment  
-===
+# Assignment 3 - Replicating a Classic Experiment  
+
+CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
+* submission name: a3-AnnaTowne-RaghavanRajkumar-MadisonShaw-CarleyTrudel
+* Github Pages: https://atowne-802.github.io/a3-Towne-Rajkumar-Shaw-Trudel/
+
+---
+## Visualizations
+
+
+## Error & Bootstrap CI's
+
+#### Avg Error per Visualization 
+
+(ranked best to worst, rounded to four decimal places)
+
+| Rank | Visualization | Avg Error |
+| --- | --- | --- |
+| 1 | Stacked Bar Graph | 2.1171 |
+| 2 | Radar Graph | 2.7978 |
+| 3 | Bubble Graph | 3.0849 |
+
+<img width="840" height="501" alt="error_graph" src="https://github.com/user-attachments/assets/d3037fd0-113d-41a5-8af2-4821d5793ed2" />
+
+
+
+
+## Design Achievements
+
+
+## Technical Achievements
+
+## Resources
+
+-----------------------------------
+# ORIGINAL INSTRUCTIONS (DELETE BEFORE SUBMITTING)
 
 For the scope of this project, assume the role of a scientist who runs experiments for a living.
 
