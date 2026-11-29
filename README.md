@@ -6,18 +6,18 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 
 ## Experiment
 
-(concise description and screenshots of your experiment)
+#### Description:
 
-Description:
+*** ADD A CONCISE DESCRIPTION OF OUR EXPERIMENT ***
 
 #### Radar Graph
-<img width="815" height="633" alt="Screenshot 2026-11-29 at 5 44 27 PM" src="https://github.com/user-attachments/assets/24cf21ac-c66f-4d60-b3e9-4e15371b1005" />
+![radarGraph](img/radarGraph.png)
 
 #### Stacked Bar Graph
-<img width="575" height="577" alt="Screenshot 2026-11-29 at 5 44 52 PM" src="https://github.com/user-attachments/assets/0b3c67b1-522d-4c01-8e90-70e6173c4ce4" />
+![stackedBarGraph](img/stackedBarGraph.png)
 
 #### Bubble Graph
-<img width="731" height="606" alt="Screenshot 2026-11-29 at 5 45 00 PM" src="https://github.com/user-attachments/assets/bd9fb339-1433-40e8-90ce-31d63d715966" />
+![bubbleGraph](img/bubbleGraph.png)
 
 
 
@@ -34,10 +34,12 @@ Description:
 | 3 | Bubble Graph | 3.0849 |
 
 #### Graph of Avg Error with Bootstrap 95% Confidence Intervals
-<img width="840" height="501" alt="error_graph" src="https://github.com/user-attachments/assets/d3037fd0-113d-41a5-8af2-4821d5793ed2" />
+![error_graph](img/error_graph.png)
 
+## Conclusions
 
-
+*** COMPARE OUR AVERAGE ERROR SCORES TO compare your average Error scores to the following chart ***
+![cleveland results](img/cleveland-results.png)
 
 ## Design Achievements
 
