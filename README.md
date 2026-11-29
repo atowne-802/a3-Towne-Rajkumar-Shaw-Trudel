@@ -34,6 +34,7 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 | 3 | Bubble Graph | 3.0849 |
 
 #### Graph of Avg Error with Bootstrap 95% Confidence Intervals
+[Code to generate graph (R)](https://colab.research.google.com/drive/1By23_lvKQ3EOjmAjC-A9w7OH48XUezmD?usp=sharing):
 ![error_graph](img/error_graph.png)
 
 ## Conclusions
