@@ -4,10 +4,24 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 * submission name: a3-AnnaTowne-RaghavanRajkumar-MadisonShaw-CarleyTrudel
 * Github Pages: https://atowne-802.github.io/a3-Towne-Rajkumar-Shaw-Trudel/
 
-## Visualizations
+## Experiment
+
+(concise description and screenshots of your experiment)
+
+Description:
+
+#### Radar Graph
+<img width="815" height="633" alt="Screenshot 2026-11-29 at 5 44 27 PM" src="https://github.com/user-attachments/assets/24cf21ac-c66f-4d60-b3e9-4e15371b1005" />
+
+#### Stacked Bar Graph
+<img width="575" height="577" alt="Screenshot 2026-11-29 at 5 44 52 PM" src="https://github.com/user-attachments/assets/0b3c67b1-522d-4c01-8e90-70e6173c4ce4" />
+
+#### Bubble Graph
+<img width="731" height="606" alt="Screenshot 2026-11-29 at 5 45 00 PM" src="https://github.com/user-attachments/assets/bd9fb339-1433-40e8-90ce-31d63d715966" />
 
 
-## Error & Bootstrap CI's
+
+## Results (Avg Error)
 
 #### Avg Error per Visualization 
 
@@ -19,6 +33,7 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 | 2 | Radar Graph | 2.7978 |
 | 3 | Bubble Graph | 3.0849 |
 
+#### Graph of Avg Error with Bootstrap 95% Confidence Intervals
 <img width="840" height="501" alt="error_graph" src="https://github.com/user-attachments/assets/d3037fd0-113d-41a5-8af2-4821d5793ed2" />
 
 
