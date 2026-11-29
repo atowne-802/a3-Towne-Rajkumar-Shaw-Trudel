@@ -47,6 +47,9 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 ## Technical Achievements
 
 ## Resources
+- https://gist.github.com/mthh/7e17b680b35b83b49f1c22a3613bd89f
+- https://observablehq.com/@d3/bubble-chart/2
+- https://observablehq.com/@d3/stacked-bar-chart/2
 
 -----------------------------------
 # ORIGINAL INSTRUCTIONS (DELETE BEFORE SUBMITTING)
