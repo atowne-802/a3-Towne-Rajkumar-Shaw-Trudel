@@ -47,6 +47,8 @@ Our experiment is based off of the Cleveland-McGill Graphical Perception experim
 *** COMPARE OUR AVERAGE ERROR SCORES TO THIS CHART (DELETE CHART AFTER COMPLETION ***
 ![cleveland results](img/cleveland-results.png)
 
+Based on the results of our experiment, the participants were able to interpret the data best when it was presented as a stacked bar graph, followed by a radar graph and then a bubble graph. The average log2 error for the stacked bar was 2.1171, with radar having a 2.7978, and bubble having a 3.0849. When comparing to the Cleveland-McGill study and the recreation of it by Heer and Bostock, we found similar trends. Our stacked bar graph results fell in the same general range, and our bubble performed slightly worse, with it having a score of 2.6 in the replication study. This corroborates the findings that subjects can better interpret values through position and length rather than circular area. The radar graph was not previously tested, and while it was thought it would perform the worst, it ended up performing better than the bubble graph. This further shows that circular area is hard to interpret for the subjects. The 95% confidence intervals also showed overlap between the radar and bubble graphs, while the stacked bar had no overlap with the other graphs. Overall the experiment found results which corroborated the Cleveland-McGill study.
+
 ## Design Achievements
 
 
