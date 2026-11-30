@@ -12,6 +12,7 @@ The experiment which we have created aims to find how participants can interpret
 - Bubble: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
 - Radar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 25% error.
 - Stacked bar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
+
 Our experiment is based off of the Cleveland-McGill Graphical Perception experiment. This study compares how people understand data through different visuals in a very similar way to our experiment. We compared the results of our experiment to that of Cleveland-McGraw to find if the data corroborated each other.
 
 #### Radar Graph
