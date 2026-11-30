@@ -48,8 +48,16 @@ Based on the results of our experiment, the participants were able to interpret 
 
 ## Design Achievements
 
+- Consistent Minimalistic Styling of UI: Kept all visualizations in the same minimalistic style of only black lines and white backgrounds as to not skew data with unknown variables.
+- Progress Bar: Implemented a Progress Bar so participants can see how much of the trial still needs to be completed.
+- Data Markers: Implemented a simple and easy to discern data marker so that subjects will be able to focus on the elements which are being compared without cluttering the chart.
 
 ## Technical Achievements
+
+- Randomized Data Generation: Generated random values and placed them in random order so as to not introduce bias's to the experiment.
+- Radar Graph Implementation: Added the radar graph, a chart which was not in the original Cleveland-McGill study or its replication by Heer and Bostock.
+- Automatic Error Calculation: Implemented Cleveland-McGill's log2 error equation to automatically calculate the accuracy of each participant's response
+- Automatic CSV Creation: Automatically created and stored all participant data within separate csv files, which were later combined to do data analysis using R and bootstrapped 95% confidence intervals for easy comparison to previous works.
 
 ## Resources
 - https://gist.github.com/mthh/7e17b680b35b83b49f1c22a3613bd89f
