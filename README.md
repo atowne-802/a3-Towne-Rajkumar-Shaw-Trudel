@@ -9,9 +9,9 @@ CRAM: Carley Trudel, Ghav Rajkumar, Anna Towne, Maddie Shaw
 #### Description:
 
 The experiment which we have created aims to find how participants can interpret data across three data visualization types. The visualization types are as follows: Radar Graphs, Stacked Bar Graphs, and Bubble Graphs. Participants were asked to estimate the percentage of a small value compared to a large one. Both of these values were marked and placed within a group of other values. The experiment was conducted across 10 participants, with each participant running 20 trials. This led to 200 total data points. The error of each trial was recorded and compiled in a csv file, where further analysis was completed about the accuracy of different data visualizations, and compared against our hypothesis. Each visualization had its own hypothesis, which are as follows.
--Bubble: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
--Radar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 25% error.
--Stacked bar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
+- Bubble: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
+- Radar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 25% error.
+- Stacked bar: Participants will be able to estimate the area of the smaller bar compared to the larger bar within 10% error.
 Our experiment is based off of the Cleveland-McGill Graphical Perception experiment. This study compares how people understand data through different visuals in a very similar way to our experiment. We compared the results of our experiment to that of Cleveland-McGraw to find if the data corroborated each other.
 
 #### Radar Graph
